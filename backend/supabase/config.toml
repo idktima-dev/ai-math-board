@@ -1,0 +1,4 @@
+project_id = "math-board"
+
+[functions.check-solution]
+verify_jwt = true

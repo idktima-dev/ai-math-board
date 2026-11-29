@@ -1,0 +1,12 @@
+{
+  "name": "math-ai-solve-problem",
+  "private": true,
+  "scripts": {
+    "test": "npm run test:frontend && npm run test:backend",
+    "test:frontend": "npm --prefix math-board test",
+    "test:backend": "npm --prefix backend test",
+    "lint": "npm --prefix math-board run lint",
+    "build": "npm --prefix math-board run build",
+    "typecheck:backend": "npm --prefix backend run typecheck"
+  }
+}

@@ -1,0 +1,29 @@
+# Environment configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local
+
+# Dependencies, build output, and local tooling state
+**/node_modules/
+**/dist/
+**/coverage/
+**/.wrangler/
+**/.supabase/
+**/supabase/.temp/
+**/.vite/
+**/.cache/
+
+# Local databases, logs, certificates, and dumps
+*.sqlite
+*.sqlite-*
+*.db
+*.dump
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+
+.DS_Store

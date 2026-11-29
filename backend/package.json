@@ -1,0 +1,12 @@
+{
+  "name": "math-board-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "deno check supabase/functions/check-solution/index.ts"
+  },
+  "devDependencies": {
+    "vitest": "^5.0.5"
+  }
+}
